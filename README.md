@@ -14,8 +14,8 @@ The project uses 2026 NFL player stats through Week 13, from [Historical Fantasy
 
 Python, pandas, SQL (SQLite), Streamlit, and Plotly.
 
-Live Dashboard
+## Live Dashboard
 
 I also made an interactive version of this project using Streamlit. You can check it out here:
 
-View my NFL Fantasy Dashboard
+[View my NFL Fantasy Dashboard](https://nfl-fantasy-insights2026-ksbnctxjv3b4gzi97hkntf.streamlit.app/)
