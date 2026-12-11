@@ -13,3 +13,9 @@ The project uses 2026 NFL player stats through Week 13, from [Historical Fantasy
 ## Tools
 
 Python, pandas, SQL (SQLite), Streamlit, and Plotly.
+
+Live Dashboard
+
+I also made an interactive version of this project using Streamlit. You can check it out here:
+
+View my NFL Fantasy Dashboard
